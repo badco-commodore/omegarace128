@@ -20,14 +20,14 @@ the reset switch the machine will boot the game.
 
 Or you can just:
 
-RUN:"OMEGARACE128"
+RUN:"OMEGA128"
 
 or
-DLOAD"OMEGARACE128""
+DLOAD"OMEGA128""
 RUN
 
 or
-LOAD "OMEGARACE128",8
+LOAD "OMEGA128",8
 RUN
 
 Based on the 1981 Bally/Midway arcade game OMEGA RACE
